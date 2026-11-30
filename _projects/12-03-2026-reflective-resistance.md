@@ -1,5 +1,5 @@
 ---
-title: "Reflective Resistance: Designing Friction into Generative AI Interactions"
+title: "Reflective Resistance: Designing Friction into AI with a Resistive Keyboard"
 card_title: "Reflective Resistance"
 image: "/assets/images/typing.gif"
 ---
