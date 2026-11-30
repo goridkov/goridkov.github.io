@@ -13,25 +13,27 @@ Previously, I received a B.S. in Mechanical Engineering from MIT, where I worked
 
 **I'm on the job market! I'm seeking full-time research roles in design research, human-centered AI, project management, or sustainability-focused product teams starting in Spring 2027!**
 
-Below you can find my published research projects. (or some non-research projects on the tab above)
+## Projects
 
-<div class="entries-grid">
-  {% assign publications = site.research | reverse %}
-  {% for post in publications %}
+Things I've designed, built, and tested with people. Click a card to learn more, or see my [published papers](/papers/).
+
+<div class="entries-grid project-cards">
+  {% assign my_projects = site.projects | reverse %}
+  {% for project in my_projects %}
     <div class="grid__item">
       <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
-        {% if post.header.teaser %}
+        {% if project.image %}
           <div class="archive__item-teaser">
-            <a href="{{ post.url | relative_url }}">
-              <img src="{{ post.header.teaser | relative_url }}" alt="">
+            <a href="{{ project.url | relative_url }}">
+              <img src="{{ project.image | relative_url }}" alt="{{ project.title }}">
             </a>
           </div>
         {% endif %}
         <h2 class="archive__item-title" itemprop="headline">
-          <a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title }}</a>
+          <a href="{{ project.url | relative_url }}" rel="permalink">{{ project.title }}</a>
         </h2>
         <div class="archive__item-excerpt" itemprop="description">
-          {{ post.excerpt | markdownify }}
+          <p>{{ project.excerpt | strip_html | truncatewords: 28 }}</p>
         </div>
       </article>
     </div>
