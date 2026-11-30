@@ -44,12 +44,47 @@ html {
     }
   }
 
-/* Homepage project cards: uniform image crop */
-.project-cards .archive__item-teaser img {
-  height: 180px;
-  object-fit: cover;
-  border-radius: 6px;
+/* Homepage project cards: title on a translucent white bar over the image */
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 2em;
+
+  @include breakpoint($large) {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
-.project-cards .archive__item-title {
-  font-size: 1.1em;
+.project-card {
+  position: relative;
+  display: block;
+  height: 200px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s, box-shadow 0.15s;
+  text-decoration: none;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  }
+}
+.project-card__title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.85);
+  color: #222;
+  font-weight: 600;
+  font-size: 0.85em;
+  line-height: 1.3;
+  padding: 10px 12px;
 }
