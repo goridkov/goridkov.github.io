@@ -1,6 +1,5 @@
 ---
 title: "Designing Friction into AI with a Variable-Resistance Keyboard"
-card_title: "Reflective Resistance"
 image: "/assets/images/typing.gif"
 ---
 
