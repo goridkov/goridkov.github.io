@@ -1,4 +1,5 @@
 ---
+group: lca
 title: "Challenges in Extracting Insights from Life Cycle Assessment Documents During Early Stage Design"
 layout: single
 author_profile: True 

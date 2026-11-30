@@ -1,4 +1,5 @@
 ---
+group: lca
 title: "Empowering designers to create life cycle informed products: heuristics for extracting insights from LCA reports"
 layout: single
 author_profile: true
