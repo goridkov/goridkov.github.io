@@ -3,7 +3,7 @@ title: "Designing Friction into AI with a Variable-Resistance Keyboard"
 image: "/assets/images/typing.gif"
 ---
 
-Generative AI is designed to be fast and frictionless, but the energy each prompt uses is invisible to the user. I wanted to know whether adding physical friction to the interaction could make people use AI more deliberately. We built both a physical and a digital prototype to test this.
+Generative AI is designed to be fast and frictionless, but the energy each prompt uses is invisible to the user. We studied whether adding physical friction to the interaction could make people use AI more deliberately.
 
 **Physical Prototype:** First, we built a variable-resistance keyboard that uses a custom inflatable TPU bladder sitting between the keycaps and base plate of a keyboard. The bladder is filled with air to increase typing resistance, and this resistance is controlled by an Arduino and motor to control how much resistance the user feels.
 
