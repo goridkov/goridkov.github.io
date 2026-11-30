@@ -10,7 +10,7 @@ Generative AI is designed to be fast and frictionless, but the energy each promp
 <figure>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
     <img src="/assets/images/rr-state1.jpg" alt="Keyboard with the bladder deflated (no resistance)" style="border-radius: 8px;">
-    <img src="/assets/images/rr-state2.jpg" alt="Keyboard with the bladder inflated (maximum resistance)" style="border-radius: 8px;">
+    <img src="/assets/images/rr-state2.png" alt="Keyboard with the bladder inflated (maximum resistance)" style="border-radius: 8px;">
   </div>
   <figcaption>The bladder deflated (no resistance) and inflated (maximum resistance), shown with keycaps removed.</figcaption>
 </figure>
