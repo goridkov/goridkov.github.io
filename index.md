@@ -20,7 +20,7 @@ Previously, I received a B.S. in Mechanical Engineering from MIT, where I worked
   {% for project in my_projects %}
     <a class="project-card" href="{{ project.url | relative_url }}">
       {% if project.image %}<img src="{{ project.image | relative_url }}" alt="{{ project.title }}">{% endif %}
-      <span class="project-card__title">{{ project.title }}</span>
+      <span class="project-card__title">{{ project.card_title | default: project.title }}</span>
     </a>
   {% endfor %}
 </div>
