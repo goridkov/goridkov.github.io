@@ -22,7 +22,7 @@ description: >- # this means to ignore newlines until "baseurl:"
 twitter_username:
 github_username:
 minimal_mistakes_skin: default
-search: true
+search: false
 
 # Build settings
 markdown: kramdown
@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Nicole Goridkov"
   avatar : "/assets/images/bio-photo-new.jpg"
-  bio    : "ph.d. mech. engineering &#183; uc berkeley fall 2026 <br> b.s. mech. engineering &#183; mit 2021 <br> <em>goridkov[at]berkeley.edu</em> <br> Design researcher interested in sustainability and AI."
+  bio    : "ph.d. mech. engineering &#183; uc berkeley 2026 <br> b.s. mech. engineering &#183; mit 2021 <br> <em>ngoridkov[at]gmail.com</em> <br> Human-centered design researcher with a mechanical engineering toolkit."
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
