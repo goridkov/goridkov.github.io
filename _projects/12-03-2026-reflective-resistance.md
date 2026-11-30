@@ -15,7 +15,7 @@ Generative AI is designed to be fast and frictionless, but the energy each promp
   <figcaption>The bladder deflated (no resistance) and inflated (maximum resistance), shown with keycaps removed.</figcaption>
 </figure>
 
-We tested both prototypes in a user study with 30 participants, who used ChatGPT to storyboard a new product, once with the digital feedback alone and once with the keyboard added. We combined think-aloud sessions, eye tracking, workload surveys, and interviews to understand how each modality shaped their behavior.
+We also built an eco-feedback browser extension displaying various energy metrics about the user's AI usage in their current session. We tested both prototypes in a user study with 30 participants, who used ChatGPT to storyboard a new product, once with the digital feedback alone and once with the keyboard added. We combined think-aloud sessions, eye tracking, workload surveys, and interviews to understand how each modality shaped their behavior.
 
 <figure>
   <img src="/assets/images/rr-setup.jpg" alt="Full study setup with keyboard, air supply, and laptop running ChatGPT" style="border-radius: 8px;">
