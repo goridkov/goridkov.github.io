@@ -22,7 +22,7 @@ We also built an eco-feedback browser extension displaying various energy metric
   <figcaption>The full study setup: keyboard, air supply, and ChatGPT with the extension.</figcaption>
 </figure>
 
-The keyboard made people slow down: participants used fewer tokens, refined their prompts, and began weighing output quality against environmental cost. Different people responded to different cues, some to the physical resistance and others to the numbers, and combining the two reached the most users. The study also showed how easily abstract metrics are ignored, an important lesson for designing feedback that people actually notice.
+We found that the keyboard made participants slow down, using fewer tokens and weighing output quality against environmental cost. Participants also responded to different cues, so combining physical and digital feedback reached the most people.
 
 *Published in the Proceedings of ASME IDETC 2026, with Allison Yuh, Diana Bolanos, and Kosa Goucher-Lambert.*
 
