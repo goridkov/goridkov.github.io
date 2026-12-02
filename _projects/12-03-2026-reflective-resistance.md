@@ -24,6 +24,8 @@ We also built an eco-feedback browser extension displaying various energy metric
 
 We found that the keyboard made participants slow down, using fewer tokens and weighing output quality against environmental cost. Participants also responded to different cues, so combining physical and digital feedback reached the most people.
 
+**Skills:** User Study Design, Mixed-Methods Research, Eye Tracking, Think-Aloud Protocols, Physical Prototyping, Arduino, Eco-Feedback Design
+
 *Published in the Proceedings of ASME IDETC 2026, with Allison Yuh, Diana Bolanos, and Kosa Goucher-Lambert.*
 
 <a href="/assets/pdfs/goridkov-rr-idetc.pdf" class="btn btn--primary">Read the paper</a>
